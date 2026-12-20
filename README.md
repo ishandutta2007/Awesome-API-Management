@@ -970,6 +970,7 @@ Capabilities include:
 | [Envoy AI Gateway](https://github.com/envoyproxy/ai-gateway) | [![Stars](https://img.shields.io/github/stars/envoyproxy/ai-gateway?style=social&color=white)](https://github.com/envoyproxy/ai-gateway/stargazers) | Kubernetes-native AI gateway initiative using Envoy |
 | [ArchGW](https://github.com/archgw/archgw) | [![Stars](https://img.shields.io/github/stars/archgw/archgw?style=social&color=white)](https://github.com/archgw/archgw/stargazers) | Intelligent AI-native gateway for agents and fast LLM routing |
 | [TrueFoundry](https://github.com/truefoundry) | [![Stars](https://img.shields.io/github/stars/truefoundry?style=social&color=white)](https://github.com/truefoundry/stargazers) | Unified AI infrastructure & LLM gateway management |
+| [ai-panel](https://github.com/ai-dashboad/ai-panel) | [![Stars](https://img.shields.io/github/stars/ai-dashboad/ai-panel?style=social&color=white)](https://github.com/ai-dashboad/ai-panel/stargazers) | Self-hosted Go (Kratos) and React AI API gateway with OpenAI/Anthropic compatibility, key-pool failover, and prepaid billing |
 
 Apache APISIX currently positions itself as both an API gateway and AI gateway, including LLM provider routing, token rate limiting, retries/fallbacks and MCP-related functionality.
 
